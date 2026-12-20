@@ -12,5 +12,19 @@
     "MessageId": 92,
     "DeveloperReply": "",
     "ShortText": "ntcn"
+  },
+  {
+    "Id": "65c53132-8501-40a6-99cb-a12c3a116c83",
+    "Type": "\u0418\u0434\u0435\u044F",
+    "Emoji": "\uD83D\uDCA1",
+    "Author": "Artem",
+    "LauncherId": "000-001",
+    "SenderLabel": "\u043D\u0438\u043A \u0438\u0437 \u043B\u0430\u0443\u043D\u0447\u0435\u0440\u0430",
+    "Text": "ntcnnnn",
+    "Date": "2026-12-20T14:20:00.1095353+03:00",
+    "Status": "New",
+    "MessageId": 93,
+    "DeveloperReply": "",
+    "ShortText": "ntcnnnn"
   }
 ]
